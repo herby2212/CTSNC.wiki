@@ -1,0 +1,1 @@
+### A list of all permissions to use CTSNC and its commands.
