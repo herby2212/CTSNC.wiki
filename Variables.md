@@ -8,36 +8,61 @@ The variables are sectioned in groups either by function or by the supported plu
 ## Internal Variables
 
 ### Symbols
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
-* <0> - 
+* <0> - █
+* <1> - ❤
+* <2> - ☀
+* <3> - ✯
+* <4> - ☢
+* <5> - ☎
+* <6> - ♫
+* <7> - ♫
+* <8> - «
+* <9> - »
+* <10> - Ω
+* <11> - ☠
+* <12> - ☣
+* <13> - ➥
+* <14> - ➦
+* <15> - ➼
+* <16> - ✪
+* <17> - ✔
+* <18> - ✖
+* <19> - ☯
+* <20> - ☭
+* <21> - ✸
+* <22> - ✈
+* <23> - ●
+* <24> - ♦
+* <25> - ☻
+* <26> - ►
+* <27> - ◄
+* <28> - ❄
+* <29> - ☃
+
 ### Blocks
+* <b0> - ┃
+* <b1> - ▁
+* <b2> - ▂
+* <b3> - ▃
+* <b4> - ▄
+* <b5> - ▅
+* <b6> - ▆
+* <b7> - ▇
+* <b8> - █
+
+### Overall
+* [ctsnc-nextline]
 
 ### Server
+* [ctsnc-server-name]
+* [ctsnc-server-players-online]
+* [ctsnc-server-players-max]
+* [ctsnc-server-time]
+* [ctsnc-server-ram-free]
+* [ctsnc-server-ram-max]
+* [ctsnc-server-ram-used]
+* [ctsnc-server-players-online-list]
+* [ctsnc-server-motd]
 
 ### Player World & Position
 * [ctsnc-world-name] - 
