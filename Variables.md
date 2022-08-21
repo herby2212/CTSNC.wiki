@@ -109,6 +109,8 @@ The variables are sectioned in groups either by function or by the supported plu
 ### TPS
 * [ctsnc-tps]
 
+***
+
 ## Plugin Variables
 ### VotingPlugin [requires the VotingPlugin plugin]
 
@@ -116,49 +118,49 @@ The variables are sectioned in groups either by function or by the supported plu
 ### GriefPrevention [requires the GriefPrevention plugin]
 
 
-### Autorank
+### Autorank [requires the Autorank plugin]
 
-### LibsDusguises
+### LibsDusguises [requires the LibsDusguises plugin]
 
-### PlayerPoints
+### PlayerPoints [requires the PlayerPoints plugin]
 
-### PointsAPI
+### PointsAPI [requires the PointsAPI plugin]
 
-### Vault/Iconomy
+### Vault/Iconomy [requires the Vault plugin]
 
-### TokenManager
+### TokenManager [requires the TokenManager plugin]
 
-### GroupManager
+### GroupManager [requires the GroupManagerplugin]
 
-### PermissionsEx
+### PermissionsEx [requires the PermissionsExplugin]
 
-### PlayerHolderAPI
+### PlayerHolderAPI [requires the PlayerHolderAPI plugin]
 * Any variable that PlaceHolderAPI features.
 
-### PvPLevels
+### PvPLevels [requires the PvPLevels plugin]
 
-### IslandWorld
+### IslandWorld [requires the IslandWorld plugin]
 
-### CoinsAPI
+### CoinsAPI [requires the CoinsAPI plugin]
 
-### LuckPerms
+### LuckPerms [requires the LuckPermsplugin]
 
-### SimpleClans
+### SimpleClans [requires the SimpleClansplugin]
 
-### BungeePerms
+### BungeePerms [requires the BungeePerms plugin]
 
-### RPGLives
+### RPGLives [requires the RPGLives plugin]
 
-### EZBlocks
+### EZBlocks [requires the EZBlocks plugin]
 
-### ASkyBlock
+### ASkyBlock [requires the ASkyBlock plugin]
 
-### Towny
+### Towny [requires the Towny plugin]
 
-### AutoSell
+### AutoSell [requires the AutoSell plugin]
 
-### Factions
+### Factions [requires the Factions plugin]
 
-### McMMO
+### McMMO [requires the McMMO plugin]
 
-### RPGPlayerLeveling
+### RPGPlayerLeveling [requires the RPGPlayerLeveling plugin]
