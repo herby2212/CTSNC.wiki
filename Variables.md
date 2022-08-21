@@ -28,6 +28,13 @@ The variables are sectioned in groups either by function or by the supported plu
 * <0> - 
 * <0> - 
 * <0> - 
+* <0> - 
+* <0> - 
+* <0> - 
+* <0> - 
+* <0> - 
+* <0> - 
+* <0> - 
 ### Blocks
 
 ### Server
