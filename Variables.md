@@ -112,46 +112,169 @@ The variables are sectioned in groups either by function or by the supported plu
 ***
 
 ## Plugin Variables
-### VotingPlugin [requires the VotingPlugin plugin]
+### VotingPlugin
+* [votingplugin-player-points]
+- [votingplugin-best-votestreak-day]
+- [votingplugin-best-votestreak-week]
+- [votingplugin-best-votestreak-month]
+* [votingplugin-highest-total-daily]
+* [votingplugin-highest-total-weekly]
+* [votingplugin-highest-total-monthly]
+- [votingplugin-milestone-count]
+* [votingplugin-voteparty-votes]
+- [votingplugin-day-totalvotes]
+- [votingplugin-day-votestreak]
+* [votingplugin-week-totalvotes]
+* [votingplugin-week-votestreak]
+- [votingplugin-month-totalvotes]
+- [votingplugin-month-votestreak]
 
++ _**Requires the VotingPlugin plugin.**_
 
-### GriefPrevention [requires the GriefPrevention plugin]
+### GriefPrevention
+* [griefprevention-player-claims]
+* [griefprevention-player-claims-limit]
+* [griefprevention-player-claims-remaining]
+* [griefprevention-player-claims-bonus]
+- [griefprevention-position-claim-id]
+- [griefprevention-position-claim-owner]
+- [griefprevention-position-claim-area]
+- [griefprevention-position-claim-height]
+- [griefprevention-position-claim-width]
 
++ _**Requires the GriefPrevention plugin.**_
 
-### Autorank [requires the Autorank plugin]
+### Autorank
+* [autorank-player-time]
+* [autorank-playtime-global]
+* [autorank-playtime-local]
 
-### LibsDusguises [requires the LibsDusguises plugin]
++ _**Requires the Autorank plugin.**_
 
-### PlayerPoints [requires the PlayerPoints plugin]
+### LibsDusguises
+* [libsdisguises-player-isdisguised]
+* [libsdisguises-player-disguise]
 
-### PointsAPI [requires the PointsAPI plugin]
++ _**Requires the LibsDusguises plugin.**_
 
-### Vault/Iconomy [requires the Vault plugin]
+### PlayerPoints
+* [playerpoints-points]
 
-### TokenManager [requires the TokenManager plugin]
++ _**Requires the PlayerPoints plugin.**_
 
-### GroupManager [requires the GroupManagerplugin]
+### PointsAPI
+* [pointsapi-points]
 
-### PermissionsEx [requires the PermissionsExplugin]
++ _**Requires the PointsAPI plugin.**_
 
-### PlayerHolderAPI [requires the PlayerHolderAPI plugin]
+### Vault/Iconomy
+* [vault-money]
+
++ _**Requires the Vault plugin.**_
+
+### TokenManager
+* [tokenmanager-tokens]
+
++ _**Requires the TokenManager plugin.**_
+
+### GroupManager
+* [groupmanager-group]
+* [groupmanager-group-prefix]
+* [groupmanager-group-suffix]
+* [groupmanager-group-primary]
+* [groupmanager-user-prefix]
+* [groupmanager-user-suffix]
+
++ _**Requires the GroupManager plugin.**_
+
+### PermissionsEx
+* [permissionsex-group]
+* [permissionsex-group-prefix]
+* [permissionsex-group-prefix]
+
++ _**Requires the PermissionsEx plugin.**_
+
+### PlayerHolderAPI
 * Any variable that PlaceHolderAPI features.
 
-### PvPLevels [requires the PvPLevels plugin]
++ _**Requires the PlayerHolderAPI plugin.**_
 
-### IslandWorld [requires the IslandWorld plugin]
+### PvPLevels
+* [pvplevels-deaths]
+* [pvplevels-kills]
+* [pvplevels-killstreak]
+* [pvplevels-level]
 
-### CoinsAPI [requires the CoinsAPI plugin]
++ _**Requires the PvPLevels plugin.**_
 
-### LuckPerms [requires the LuckPermsplugin]
+### IslandWorld
+* [islandworld-island-have]
+* [islandworld-island-canBuild]
+* [islandworld-player-points]
 
-### SimpleClans [requires the SimpleClansplugin]
++ _**Requires the IslandWorld plugin.**_
 
-### BungeePerms [requires the BungeePerms plugin]
+### CoinsAPI
+* [coinsapi-player-coins]
 
-### RPGLives [requires the RPGLives plugin]
++ _**Requires the CoinsAPI plugin.**_
 
-### EZBlocks [requires the EZBlocks plugin]
+### LuckPerms
+* [luckperms-group-displayname]"
+* [luckperms-group-friendlyname]
+- [luckperms-player-prefix]
+- [luckperms-player-suffix]
+* [luckperms-player-primaryGroup]
+
++ _**Requires the LuckPermsplugin.**_
+
+### SimpleClans
+* [simpleclans-player-joindate]
+* [simpleclans-player-lastseen]
+* [simpleclans-player-rank]
+* [simpleclans-player-tag]
+* [simpleclans-player-flags]
+* [simpleclans-player-kills-neutral]
+* [simpleclans-player-kills-civilian]
+* [simpleclans-player-kills-rival]
+* [simpleclans-player-deaths]
+* [simpleclans-player-kdr]
+* [simpleclans-player-inactivedays]
+- [simpleclans-clan-name]
+- [simpleclans-clan-colortag]
+- [simpleclans-clan-capeurl]
+- [simpleclans-clan-flags]
+- [simpleclans-clan-founded]
+- [simpleclans-clan-tag]
+- [simpleclans-clan-balance]
+- [simpleclans-clan-size]
+- [simpleclans-clan-total-neutral]
+- [simpleclans-clan-total-civilian]
+- [simpleclans-clan-total-rival]
+- [simpleclans-clan-total-deaths]
+- [simpleclans-clan-total-kdr]
+
++ _**Requires the SimpleClans plugin.**_
+
+### BungeePerms
+* [bungeeperms-group-prefix]
+* [bungeeperms-group-suffix]
+* [bungeeperms-group-name]
+- [bungeeperms-player-rank]
+
++ _**Requires the BungeePerms plugin.**_
+
+### RPGLives
+* [rpglives-player-lives]
+* [rpglives-player-maxlives]
+* [rpglives-player-regentime]
+
++ _**Requires the RPGLives plugin.**_
+
+### EZBlocks
+* [ezblocks-player-blocksbroken]
+
++ _**Requires the EZBlocks plugin.**_
 
 ### ASkyBlock [requires the ASkyBlock plugin]
 
