@@ -182,8 +182,8 @@ The variables are sectioned in groups either by function or by the supported plu
 * [groupmanager-group-prefix]
 * [groupmanager-group-suffix]
 * [groupmanager-group-primary]
-* [groupmanager-user-prefix]
-* [groupmanager-user-suffix]
+- [groupmanager-user-prefix]
+- [groupmanager-user-suffix]
 
 + _**Requires the GroupManager plugin.**_
 
@@ -220,7 +220,7 @@ The variables are sectioned in groups either by function or by the supported plu
 + _**Requires the CoinsAPI plugin.**_
 
 ### LuckPerms
-* [luckperms-group-displayname]"
+* [luckperms-group-displayname]
 * [luckperms-group-friendlyname]
 - [luckperms-player-prefix]
 - [luckperms-player-suffix]
@@ -276,14 +276,128 @@ The variables are sectioned in groups either by function or by the supported plu
 
 + _**Requires the EZBlocks plugin.**_
 
-### ASkyBlock [requires the ASkyBlock plugin]
+### ASkyBlock
+* [askyblock-player-resetsleft]
+* [askyblock-player-location-warpowner]
+- [askyblock-player-challenge-status]
+- [askyblock-player-challenge-times]
+* [askyblock-player-home-world]
+* [askyblock-player-home-x]
+* [askyblock-player-home-y]
+* [askyblock-player-home-z]
+- [askyblock-player-island-name]
+- [askyblock-player-island-level]
+- [askyblock-player-island-world]
+- [askyblock-player-island-x]
+- [askyblock-player-island-y]
+- [askyblock-player-island-z]
+* [askyblock-islands-world]
+* [askyblock-islands-count]
+- [askyblock-spawn-world]
+- [askyblock-spawn-x]
+- [askyblock-spawn-y]
+- [askyblock-spawn-z]
+- [askyblock-spawn-range]
 
-### Towny [requires the Towny plugin]
++ _**Requires the ASkyBlock plugin.**_
 
-### AutoSell [requires the AutoSell plugin]
+### Towny
+* [towny-town-isCapital]
+* [towny-town-bonusBlocks]
+* [towny-town-bonusBlocksCost]
+* [towny-town-commercialPlotPrice]
+* [towny-town-commercialPlotTax]
+* [towny-town-embassyPlotPrice]
+* [towny-town-embassyPlotTax]
+* [towny-town-economyName]
+* [towny-town-holdingBalance]
+* [towny-town-maxOutpostSpawn]
+* [towny-town-maxJailSpawn]
+* [towny-town-name]
+* [towny-town-plotPrice]
+* [towny-town-plotTax]
+* [towny-town-tag]
+* [towny-town-taxes]
+* [towny-town-totalBlocks]
+* [towny-town-mayor]
+* [towny-town-nation]
 
-### Factions [requires the Factions plugin]
++ _**Requires the Towny plugin.**_
 
-### McMMO [requires the McMMO plugin]
+### AutoSell
+* [autosell-format-items]
+* [autosell-format-thousands]
+* [autosell-format-millions]
+* [autosell-format-billions]
+* [autosell-format-trillions]
+* [autosell-format-quadrillions]
+- [autosell-fortune-drops-max]
+- [autosell-fortune-drops-min]
+- [autosell-fortune-modifier]"
+- [autosell-fortune-multiplier]
+* [autosell-interval-sellannouncer]
+* [autosell-interval-ingottoblock]
+- [autosell-player-multiplier]
+- [autosell-player-multiplier-timeleft]
+* [autosell-multiplier-max]
+- [autosell-player-shop-name]
+- [autosell-player-shop-priority]
+- [autosell-player-shop-size]
 
-### RPGPlayerLeveling [requires the RPGPlayerLeveling plugin]
++ _**Requires the AutoSell plugin.**_
+
+### Factions
+* [factions-player-title]
+* [factions-player-role]
+* [factions-player-name]
+- [factions-player-power]
+- [factions-player-power-perhour]
+- [factions-player-power-perdeath]
+- [factions-player-power-min]
+- [factions-player-power-max-universal]
+- [factions-player-power-max]
+* [factions-player-power-boost]
+* [factions-faction-basename]
+* [factions-faction-description]
+* [factions-faction-motd]
+* [factions-faction-lands]
+* [factions-faction-leader]
+* [factions-faction-onlineplayers]
+- [factions-faction-power]
+- [factions-faction-power-max]
+- [factions-faction-power-boost]
+* [factions-faction-name]
+* [factions-faction-claimedworlds]
+* [factions-faction-players]
+
++ _**Requires the Factions plugin.**_
+
+### McMMO
+* [mcmmo-powerlevel-player]
+* [mcmmo-powerlevel-cap]
+- [mcmmo-party-name]
+- [mcmmo-party-leader]
+- [mcmmo-party-ally]
+- [mcmmo-party-members]
+- [mcmmo-party-members-online]
+- [mcmmo-party-members-online-list]
+* [mcmmo-chat-admin-isusing]
+* [mcmmo-chat-party-isusing]
+
++ _**Requires the McMMO plugin.**_
+
+### RPGPlayerLeveling
+* [rpgplayerleveling-level]
+* [rpgplayerleveling-statspoints]
+* [rpgplayerleveling-strength]
+* [rpgplayerleveling-stamina]
+* [rpgplayerleveling-dexterity]
+* [rpgplayerleveling-intellect]
+- [rpgplayerleveling-power]
+- [rpgplayerleveling-power-max]
+* [rpgplayerleveling-mana]
+* [rpgplayerleveling-mana-max]
+- [rpgplayerleveling-exp]
+- [rpgplayerleveling-exp-max]
+
++ _**Requires the RPGPlayerLeveling plugin.**_
